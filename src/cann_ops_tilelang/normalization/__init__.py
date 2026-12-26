@@ -8,6 +8,7 @@ __all__ = [
     'fused_dit_gate_residual_layernorm_gamma_beta',
     'fused_dit_gate_residual_layernorm_gamma_beta_bwd',
     'fused_dit_gate_residual_layernorm_gamma_beta_quant',
+    'fused_dit_gate_residual_layernorm_scale_shift',
     'layer_norm_fn',
     'norm_fn',
 ]
@@ -17,4 +18,5 @@ from .fused_dit_gate_residual_layernorm import (
     fused_dit_gate_residual_layernorm_gamma_beta_quant,
 )
 from .fused_dit_gate_residual_layernorm_bwd import fused_dit_gate_residual_layernorm_gamma_beta_bwd
+from .fused_dit_gate_residual_layernorm_scale_shift import fused_dit_gate_residual_layernorm_scale_shift
 from .norm import layer_norm_fn, norm_fn

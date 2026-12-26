@@ -1,0 +1,269 @@
+{
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_error_non_cuda": {
+    "peak_npu_mb": 0.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_error_wrong_dtype": {
+    "peak_npu_mb": 37.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=131,hidden=1024,biases=0,]": {
+    "peak_npu_mb": 24.2
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=131,hidden=1024,biases=1,]": {
+    "peak_npu_mb": 24.2
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=131,hidden=192,biases=0,]": {
+    "peak_npu_mb": 17.4
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=131,hidden=192,biases=1,]": {
+    "peak_npu_mb": 17.5
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=131,hidden=3072,biases=0,]": {
+    "peak_npu_mb": 39.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=131,hidden=3072,biases=1,]": {
+    "peak_npu_mb": 39.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=131,hidden=64,biases=0,]": {
+    "peak_npu_mb": 16.5
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=131,hidden=64,biases=1,]": {
+    "peak_npu_mb": 16.5
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=131,hidden=7168,biases=0,]": {
+    "peak_npu_mb": 70.2
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=2,hidden=1024,biases=0,]": {
+    "peak_npu_mb": 16.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=2,hidden=1024,biases=1,]": {
+    "peak_npu_mb": 16.2
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=2,hidden=192,biases=0,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=2,hidden=192,biases=1,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=2,hidden=3072,biases=0,]": {
+    "peak_npu_mb": 16.4
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=2,hidden=3072,biases=1,]": {
+    "peak_npu_mb": 16.4
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=2,hidden=64,biases=0,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=2,hidden=64,biases=1,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=2,hidden=7168,biases=0,]": {
+    "peak_npu_mb": 16.8
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=4096,hidden=1024,biases=0,]": {
+    "peak_npu_mb": 256.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=4096,hidden=1024,biases=1,]": {
+    "peak_npu_mb": 256.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=4096,hidden=192,biases=0,]": {
+    "peak_npu_mb": 61.6
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=4096,hidden=192,biases=1,]": {
+    "peak_npu_mb": 61.6
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=4096,hidden=3072,biases=0,]": {
+    "peak_npu_mb": 736.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=4096,hidden=3072,biases=1,]": {
+    "peak_npu_mb": 736.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=4096,hidden=64,biases=0,]": {
+    "peak_npu_mb": 31.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=4096,hidden=64,biases=1,]": {
+    "peak_npu_mb": 31.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=1,num_rows=4096,hidden=7168,biases=0,]": {
+    "peak_npu_mb": 1696.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=131,hidden=1024,biases=0,]": {
+    "peak_npu_mb": 31.4
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=131,hidden=1024,biases=1,]": {
+    "peak_npu_mb": 31.4
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=131,hidden=192,biases=0,]": {
+    "peak_npu_mb": 18.9
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=131,hidden=192,biases=1,]": {
+    "peak_npu_mb": 18.9
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=131,hidden=3072,biases=0,]": {
+    "peak_npu_mb": 62.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=131,hidden=3072,biases=1,]": {
+    "peak_npu_mb": 62.2
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=131,hidden=64,biases=0,]": {
+    "peak_npu_mb": 17.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=131,hidden=64,biases=1,]": {
+    "peak_npu_mb": 17.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=131,hidden=7168,biases=0,]": {
+    "peak_npu_mb": 124.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=2,hidden=1024,biases=0,]": {
+    "peak_npu_mb": 16.2
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=2,hidden=1024,biases=1,]": {
+    "peak_npu_mb": 16.3
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=2,hidden=192,biases=0,]": {
+    "peak_npu_mb": 16.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=2,hidden=192,biases=1,]": {
+    "peak_npu_mb": 16.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=2,hidden=3072,biases=0,]": {
+    "peak_npu_mb": 16.7
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=2,hidden=3072,biases=1,]": {
+    "peak_npu_mb": 16.8
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=2,hidden=64,biases=0,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=2,hidden=64,biases=1,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=2,hidden=7168,biases=0,]": {
+    "peak_npu_mb": 17.7
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=4096,hidden=1024,biases=0,]": {
+    "peak_npu_mb": 496.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=4096,hidden=1024,biases=1,]": {
+    "peak_npu_mb": 496.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=4096,hidden=192,biases=0,]": {
+    "peak_npu_mb": 106.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=4096,hidden=192,biases=1,]": {
+    "peak_npu_mb": 106.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=4096,hidden=3072,biases=0,]": {
+    "peak_npu_mb": 1456.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=4096,hidden=3072,biases=1,]": {
+    "peak_npu_mb": 1456.2
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=4096,hidden=64,biases=0,]": {
+    "peak_npu_mb": 48.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=4096,hidden=64,biases=1,]": {
+    "peak_npu_mb": 48.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift[batch=2,num_rows=4096,hidden=7168,biases=0,]": {
+    "peak_npu_mb": 3376.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_compile[single_stage_pipeline,]": {
+    "peak_npu_mb": 45.4
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_compile[two_stage_pipeline,]": {
+    "peak_npu_mb": 20.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_compile[two_stage_pipeline_with_biases,]": {
+    "peak_npu_mb": 28.4
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_compile_composition": {
+    "peak_npu_mb": 28.8
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_compile_core_config": {
+    "peak_npu_mb": 19.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_compile_empty": {
+    "peak_npu_mb": 0.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_empty_rows": {
+    "peak_npu_mb": 0.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_exact_modulation": {
+    "peak_npu_mb": 16.3
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_opcheck": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_precision_stress[large_magnitude,]": {
+    "peak_npu_mb": 34.8
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_precision_stress[large_mean,]": {
+    "peak_npu_mb": 34.8
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_registered_op": {
+    "peak_npu_mb": 16.4
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_rejects_invalid_inputs[bias_hidden_too_large,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_rejects_invalid_inputs[gate_bias_fp16,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_rejects_invalid_inputs[gate_contiguous,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_rejects_invalid_inputs[gate_shape_mismatch,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_rejects_invalid_inputs[hidden_not_multiple_of_64,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_rejects_invalid_inputs[hidden_too_large,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_rejects_invalid_inputs[input_2d,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_rejects_invalid_inputs[input_cpu,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_rejects_invalid_inputs[input_fp16,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_rejects_invalid_inputs[input_non_contiguous,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_rejects_invalid_inputs[input_not_tensor,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_rejects_invalid_inputs[scale_bias_wrong_shape,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_rejects_invalid_inputs[shift_bias_cpu,]": {
+    "peak_npu_mb": 16.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_ub_plan": {
+    "peak_npu_mb": 0.0
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_fused_dit_gate_residual_layernorm_scale_shift_zero_variance_row": {
+    "peak_npu_mb": 16.2
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_gate_residual_scale_shift_bf16[1-1920,]": {
+    "peak_npu_mb": 380.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_gate_residual_scale_shift_bf16[1-768,]": {
+    "peak_npu_mb": 161.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_gate_residual_scale_shift_bf16[2-1920,]": {
+    "peak_npu_mb": 737.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_gate_residual_scale_shift_bf16[2-768,]": {
+    "peak_npu_mb": 304.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_gate_residual_scale_shift_bf16[4-1920,]": {
+    "peak_npu_mb": 1458.1
+  },
+  "normalization/test_fused_dit_gate_residual_layernorm_scale_shift.py::test_odd_num_rows": {
+    "peak_npu_mb": 161.2
+  }
+}

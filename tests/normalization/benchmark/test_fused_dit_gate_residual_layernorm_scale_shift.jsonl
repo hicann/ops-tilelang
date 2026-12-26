@@ -1,0 +1,2 @@
+{"kernel": "fused_dit_gate_residual_layernorm_scale_shift", "operation": "fwd", "params": {"batch": 1, "hidden": 3072, "num_rows": 4096}, "param_id": "batch=1,num_rows=4096,hidden=3072,", "cluster": "a5", "time_us": 139.25, "extras": {"bandwidth_gbs": 1265.0814}}
+{"kernel": "fused_dit_gate_residual_layernorm_scale_shift", "operation": "fwd", "params": {"batch": 2, "hidden": 3072, "num_rows": 8192}, "param_id": "batch=2,num_rows=8192,hidden=3072,", "cluster": "a5", "time_us": 554.96, "extras": {"bandwidth_gbs": 1269.7114}}

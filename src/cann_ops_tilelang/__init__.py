@@ -67,6 +67,7 @@ __all__ = [
     'embedding_grad_reduce',
     'embedding_lookup',
     'fp8_block_mean_pooling',
+    'fused_dit_gate_residual_layernorm_scale_shift',
     'fused_sample',
     'gather',
     'gather_elements',
@@ -199,6 +200,7 @@ from .normalization import (
     fused_dit_gate_residual_layernorm_gamma_beta,
     fused_dit_gate_residual_layernorm_gamma_beta_bwd,
     fused_dit_gate_residual_layernorm_gamma_beta_quant,
+    fused_dit_gate_residual_layernorm_scale_shift,
     layer_norm_fn,
     norm_fn,
 )
