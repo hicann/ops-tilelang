@@ -3,6 +3,7 @@
 # See LICENSE in the repository root for the full license text.
 
 __all__ = [
+    'add_rms_norm_dynamic_quant',
     'cross_entropy_forward',
     'engram_fused_weight',
     'engram_gate_bwd',
@@ -197,6 +198,7 @@ from .multimodal import (
     shuffle_image_tokens,
 )
 from .normalization import (
+    add_rms_norm_dynamic_quant,
     fused_dit_gate_residual_layernorm_gamma_beta,
     fused_dit_gate_residual_layernorm_gamma_beta_bwd,
     fused_dit_gate_residual_layernorm_gamma_beta_quant,

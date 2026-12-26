@@ -5,6 +5,7 @@
 """Normalization operators for Ascend."""
 
 __all__ = [
+    'add_rms_norm_dynamic_quant',
     'fused_dit_gate_residual_layernorm_gamma_beta',
     'fused_dit_gate_residual_layernorm_gamma_beta_bwd',
     'fused_dit_gate_residual_layernorm_gamma_beta_quant',
@@ -13,6 +14,7 @@ __all__ = [
     'norm_fn',
 ]
 
+from .add_rms_norm_dynamic_quant import add_rms_norm_dynamic_quant
 from .fused_dit_gate_residual_layernorm import (
     fused_dit_gate_residual_layernorm_gamma_beta,
     fused_dit_gate_residual_layernorm_gamma_beta_quant,
